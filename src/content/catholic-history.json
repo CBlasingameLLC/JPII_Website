@@ -23,6 +23,13 @@
         "source": "https://en.wikipedia.org/wiki/Pope_John_II"
       }
     ],
+    "01-03": [
+      {
+        "year": 236,
+        "text": "Pope St. Anterus died in Rome after only a few weeks as pope, one of the shortest pontificates on record. He was buried in the papal crypt of the Catacomb of Callixtus on the Appian Way; the ancient claim that he was martyred for collecting the acts of earlier martyrs is treated with skepticism by modern historians.",
+        "source": "https://en.wikipedia.org/wiki/Pope_Anterus"
+      }
+    ],
     "01-04": [
       {
         "year": 1821,
@@ -35,6 +42,13 @@
         "year": 1964,
         "text": "Pope Paul VI met Ecumenical Patriarch Athenagoras I on the Mount of Olives in Jerusalem, the first meeting between a pope and the patriarch of Constantinople after centuries of estrangement between Rome and the Eastern Orthodox churches.",
         "source": "https://www.vaticannews.va/en/vatican-city/news/2024-01/pope-paul-vi-athenagoras-sixtieth-anniversary-jerusalem-meeting.html"
+      }
+    ],
+    "01-06": [
+      {
+        "year": 1275,
+        "text": "St. Raymond of Penyafort, a Catalan Dominican friar and canon lawyer, died in Barcelona at about 100 years old. Four decades earlier, Pope Gregory IX had commissioned him to compile a single authoritative collection of Church law, the Decretals, which stayed the official code of canon law for nearly 700 years.",
+        "source": "https://www.britannica.com/biography/Saint-Raymond-of-Penafort"
       }
     ],
     "01-08": [
@@ -441,6 +455,13 @@
         "source": "https://en.wikipedia.org/wiki/St._Peter%27s_Basilica"
       }
     ],
+    "11-19": [
+      {
+        "year": 496,
+        "text": "Pope St. Gelasius I died in Rome, four years into his pontificate. He had written forcefully to the Byzantine emperor on the separate authority of popes and rulers, and his feast is kept two days later, on the date of his burial rather than his death.",
+        "source": "https://www.britannica.com/biography/Saint-Gelasius-I"
+      }
+    ],
     "11-20": [
       {
         "year": 869,
@@ -504,6 +525,13 @@
         "source": "https://www.newoxfordreview.org/mass-in-english-spread-like-wildfire"
       }
     ],
+    "11-30": [
+      {
+        "year": 722,
+        "text": "Pope Gregory II consecrated the English-born monk Boniface a missionary bishop in Rome, with authority to evangelize the Germanic peoples east of the Rhine. Boniface went on to spend decades founding monasteries and dioceses across Frisia and Germany, until his death there in 754.",
+        "source": "https://en.wikipedia.org/wiki/Pope_Gregory_II"
+      }
+    ],
     "12-01": [
       {
         "year": 1916,
@@ -537,6 +565,13 @@
         "year": 1484,
         "text": "Pope Innocent VIII issued the bull Summis Desiderantes Affectibus, authorizing two Dominican friars, Heinrich Kramer and Jacob Sprenger, to prosecute witchcraft in parts of Germany. Kramer printed the bull as a preface to his own witch-hunting manual, the Malleus Maleficarum, to borrow its authority.",
         "source": "https://en.wikipedia.org/wiki/Summis_desiderantes_affectibus"
+      }
+    ],
+    "12-06": [
+      {
+        "year": 343,
+        "text": "St. Nicholas, a bishop of Myra in present-day Turkey, died on this date by long-standing tradition, though almost nothing about his life is independently documented — even the year of his death is disputed among scholars, ranging from the 340s to the early 350s. Centuries of stories about his secret gifts to the poor eventually made him the model for the modern Santa Claus.",
+        "source": "https://www.historytoday.com/archive/st-nicholas-myra"
       }
     ],
     "12-07": [
@@ -635,6 +670,20 @@
         "source": "https://w2.vatican.va/content/vatican/en/holy-father/clemente-iii.html"
       }
     ],
+    "12-20": [
+      {
+        "year": 1073,
+        "text": "St. Dominic of Silos, a Spanish Benedictine monk, died at the abbey of Santo Domingo de Silos in Castile, which he had led for nearly three decades. He had been forced out of his previous monastery in Navarre and taken in by the king of Castile, who put him in charge of Silos; under him the community grew from a handful of monks to about forty and became known for its scriptorium.",
+        "source": "https://en.wikipedia.org/wiki/Dominic_of_Silos"
+      }
+    ],
+    "12-21": [
+      {
+        "year": 1597,
+        "text": "St. Peter Canisius, a Dutch Jesuit priest who helped lead the Catholic response to the Reformation in German-speaking Europe, died in Fribourg, Switzerland, at 76, where he had spent his final two decades as a teacher and founder of the city's Jesuit college. He was canonized and declared a Doctor of the Church on the same day in 1925.",
+        "source": "https://www.vaticannews.va/en/saints/12/21/st--peter-canisius--jesuit--and-doctor-of-the-church.html"
+      }
+    ],
     "12-22": [
       {
         "year": 1917,
@@ -670,6 +719,13 @@
         "source": "https://en.wikipedia.org/wiki/J%C3%B3zsef_Mindszenty"
       }
     ],
+    "12-27": [
+      {
+        "year": 399,
+        "text": "St. Fabiola, a wealthy Roman widow who had once been excommunicated for divorcing and remarrying while her first husband still lived, died in Rome. After her second husband's death she did public penance in the street outside the Lateran basilica, then gave away her fortune and founded what historians call the first public hospital in the West, where she nursed patients with her own hands.",
+        "source": "https://www.newadvent.org/cathen/05743a.htm"
+      }
+    ],
     "12-29": [
       {
         "year": 1170,
@@ -682,6 +738,13 @@
         "year": 1993,
         "text": "The Holy See and the State of Israel signed the Fundamental Agreement in Jerusalem, laying the framework for full diplomatic relations, which both sides established three weeks later on January 19, 1994.",
         "source": "https://en.wikipedia.org/wiki/Fundamental_Agreement_between_the_Holy_See_and_the_State_of_Israel"
+      }
+    ],
+    "12-31": [
+      {
+        "year": 2022,
+        "text": "Pope Emeritus Benedict XVI died at the Mater Ecclesiae Monastery inside the Vatican, where he had lived since resigning the papacy in 2013 — the first pope to step down voluntarily in centuries. He was 95.",
+        "source": "https://en.wikipedia.org/wiki/Death_and_funeral_of_Pope_Benedict_XVI"
       }
     ]
   }
