@@ -79,6 +79,13 @@
         "source": "https://en.wikipedia.org/wiki/Pope_Fabian"
       }
     ],
+    "01-11": [
+      {
+        "year": 705,
+        "text": "Pope John VI died in Rome after ruling the church for a little over three years. Earlier in his papacy he had sent priests carrying money into the camp of Gisulf, the Lombard duke of Benevento, to ransom captives after Gisulf's troops marched to the edge of the city.",
+        "source": "https://en.wikipedia.org/wiki/Pope_John_VI"
+      }
+    ],
     "01-12": [
       {
         "year": 1700,
@@ -107,11 +114,46 @@
         "source": "https://en.wikipedia.org/wiki/Joseph_Vaz"
       }
     ],
+    "01-18": [
+      {
+        "year": 1908,
+        "text": "Paul Wattson, an Anglican friar at Graymoor, New York who entered the Catholic Church the following year, launched an eight-day Church Unity Octave running from the feast of St. Peter's Chair to the feast of St. Paul's conversion on January 25. In 1916 Pope Benedict XV extended the observance, since renamed the Week of Prayer for Christian Unity, to the whole church.",
+        "source": "https://en.wikipedia.org/wiki/Week_of_Prayer_for_Christian_Unity"
+      }
+    ],
+    "01-20": [
+      {
+        "year": 250,
+        "text": "Pope Fabian died during the Decian persecution of Christians, probably in prison rather than by public execution. He had governed the church for fourteen years after his election in 236, during which he commissioned extensive work in Rome's catacombs.",
+        "source": "https://en.wikipedia.org/wiki/Pope_Fabian"
+      }
+    ],
+    "01-23": [
+      {
+        "year": 1789,
+        "text": "John Carroll completed the purchase of land in Georgetown, outside Washington, D.C., to build what became Georgetown University, the first Catholic institution of higher learning in the United States. Construction on the first building had already begun the previous year.",
+        "source": "https://en.wikipedia.org/wiki/History_of_Georgetown_University"
+      }
+    ],
     "01-25": [
       {
         "year": 1959,
         "text": "John XXIII announced he would convene an ecumenical council. He had been pope barely three months, and almost nobody expected it — the announcement reportedly met with silence from the cardinals in the room.",
         "source": "https://www.britannica.com/event/Second-Vatican-Council"
+      }
+    ],
+    "01-27": [
+      {
+        "year": 1540,
+        "text": "St. Angela Merici died in Brescia, Italy, at 65. A laywoman whose followers took no formal vows and lived in their own homes rather than a convent, she had founded the Company of St. Ursula five years earlier to educate girls; it grew into the Ursuline order.",
+        "source": "https://en.wikipedia.org/wiki/Angela_Merici"
+      }
+    ],
+    "01-28": [
+      {
+        "year": 814,
+        "text": "Charlemagne died at his palace in Aachen after a bout of pleurisy, fourteen years after Pope Leo III crowned him Holy Roman Emperor on Christmas Day in Rome. He was buried in Aachen Cathedral, which he had built as his imperial church.",
+        "source": "https://www.britannica.com/facts/Charlemagne"
       }
     ],
     "02-11": [
@@ -780,6 +822,13 @@
         "year": 399,
         "text": "St. Fabiola, a wealthy Roman widow who had once been excommunicated for divorcing and remarrying while her first husband still lived, died in Rome. After her second husband's death she did public penance in the street outside the Lateran basilica, then gave away her fortune and founded what historians call the first public hospital in the West, where she nursed patients with her own hands.",
         "source": "https://www.newadvent.org/cathen/05743a.htm"
+      }
+    ],
+    "12-28": [
+      {
+        "year": 1622,
+        "text": "St. Francis de Sales, bishop of Geneva, died in Lyon, France, at 55. His book Introduction to the Devout Life, addressed to laypeople rather than clergy or religious, made him a model of practical, approachable spirituality.",
+        "source": "https://www.britannica.com/biography/Saint-Francis-of-Sales"
       }
     ],
     "12-29": [
